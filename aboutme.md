@@ -48,9 +48,15 @@ is written in and where I want to build controllers and infrastructure tooling n
 
 ### Certifications & education
 
+I think certifications are more valuable now than they've been in years. AI can write a Terraform
+module or a Kubernetes manifest in seconds, so the scarce skill is knowing whether it's right: what
+it will do to a live cluster, why it failed, and how to recover. A proctored, hands-on exam is one
+of the few signals left that proves that competency is mine and not my tools'. I use Claude Code
+every day, and the certs are how I make sure I can still verify everything it hands me.
+
+- **HashiCorp Certified: Terraform Associate**, HashiCorp, 2026
 - **Certified Kubernetes Administrator (CKA)**, CNCF / Linux Foundation, 2026
-- **M.S. Visualization**, Arts, Entertainment & Media Management, Texas A&M University
-- **M.Des. Procedural Art & Visual Storytelling**, Victoria University of Wellington
+- **Ansible** and **Terraform** courses, KodeKloud
 - **B.S. Visualization, Minor in Computer Science**, Texas A&M University
 
 ### Games
