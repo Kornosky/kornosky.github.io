@@ -20,14 +20,15 @@ failures and fixes that became the team's operational foundation.
 As Technical Lead of Render Operations I owned the scheduling layer of a heterogeneous fleet of
 500+ GPU/CPU nodes running thousands of concurrent batch jobs across simultaneous productions. That
 meant capacity planning, scheduler tuning, resource-aware placement, and failure triage with
-auto-retry so common failures stopped reaching users. I built ieFarm, a service layer over the
+auto-retry so common failures stopped reaching users; those self-healing tools cut workers needing
+manual fixes by 40%. I built ieFarm, a service layer over the
 Deadline scheduler API that turned job submission into a reproducible, versioned workflow, and I
-hired and led a five-person operations team with on-call and incident response, so I know what it
-means to be the person paged when the cluster is down.
+hired, trained and led the operations team and was on call for the farm, so I know what it
+means to be the person people turn to when the cluster is down.
 
 Now, as Pipeline Technical Director, I'm modernizing how the studio builds and ships software: I
 architected Rez as the studio-wide package manager so every module is versioned and deployed
-independently, and led the cross-department migration with zero production downtime. I moved code
+independently, and led the cross-department migration while productions kept running. I moved code
 distribution from pushed git checkouts to a pull-based updater service, brought in Vault for secrets,
 and gated production behind GitLab CI.
 
@@ -43,8 +44,7 @@ for S3-compatible artifact storage, plus a self-hosted GPU inference node servin
 Tailscale mesh.
 
 **Languages.** Python is my production language: five years of services, automation, and scheduler
-integrations. Go is the language I'm actively learning, because it's what the Kubernetes ecosystem
-is written in and where I want to build controllers and infrastructure tooling next.
+integrations.
 
 ### Certifications & education
 
@@ -54,7 +54,7 @@ it will do to a live cluster, why it failed, and how to recover. A proctored, ha
 of the few signals left that proves that competency is mine and not my tools'. I use Claude Code
 every day, and the certs are how I make sure I can still verify everything it hands me.
 
-- **HashiCorp Certified: Terraform Associate**, HashiCorp, 2026
+- **HashiCorp Certified: Terraform Associate**, HashiCorp, 2026 ([verify](https://www.credly.com/badges/6da4a4b9-f1e5-4e12-aa20-d447db6763cb/public_url))
 - **Certified Kubernetes Administrator (CKA)**, CNCF / Linux Foundation, 2026
 - **Ansible** and **Terraform** courses, KodeKloud
 - **B.S. Visualization, Minor in Computer Science**, Texas A&M University

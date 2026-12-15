@@ -1,7 +1,7 @@
 ---
 layout: base
 title: Chris Kornosky · Infrastructure Engineer
-share-description: "Infrastructure engineer and Certified Kubernetes Administrator focused on Kubernetes, distributed compute, and ML infrastructure."
+share-description: "Infrastructure engineer (CKA, Terraform Associate) who builds self-healing automation for hardware fleets, release pipelines and AI compute."
 ---
 
 <!-- ===== Hero ===== -->
@@ -10,10 +10,11 @@ share-description: "Infrastructure engineer and Certified Kubernetes Administrat
     <div class="ck-hero-eyebrow">// chris kornosky · kubernetes · distributed compute · ml infra</div>
     <h1>I build <span class="ck-rotate" id="ck-rotate">reliable</span> infrastructure<br>for <span class="ck-accent">distributed compute</span>.</h1>
     <p class="ck-hero-sub">
-      Certified Kubernetes Administrator who owned the scheduling layer of a 500+ node GPU/CPU
-      render farm running thousands of concurrent batch jobs. A render farm is a batch GPU cluster
-      with different payloads; I'm bringing that production scheduling experience to ML
-      infrastructure and AI compute.
+      I keep fleets of real hardware healthy without people in the loop. I owned a 500+ node
+      GPU/CPU compute platform running thousands of concurrent jobs, built the self-healing
+      automation that cut manual fixes by 40%, and created the operations role, team and runbooks
+      from nothing. Certified Kubernetes Administrator and Terraform Associate, bringing that to
+      AI compute.
     </p>
     <div class="ck-hero-actions">
       <a class="ck-btn ck-btn-primary" href="#projects">View my work <i class="fas fa-arrow-down"></i></a>
@@ -23,10 +24,12 @@ share-description: "Infrastructure engineer and Certified Kubernetes Administrat
     <div class="ck-chips">
       <span class="ck-chip">Kubernetes · CKA</span>
       <span class="ck-chip">Terraform Associate</span>
-      <span class="ck-chip">Distributed compute</span>
+      <span class="ck-chip">Self-healing automation</span>
+      <span class="ck-chip">Fleet reliability</span>
+      <span class="ck-chip">Release gates · CI/CD</span>
       <span class="ck-chip">GPU scheduling</span>
       <span class="ck-chip">ML infrastructure</span>
-      <span class="ck-chip">Python · Go</span>
+      <span class="ck-chip">Python</span>
     </div>
   </div>
 </section>
@@ -35,32 +38,34 @@ share-description: "Infrastructure engineer and Certified Kubernetes Administrat
 <section class="ck-section" id="focus">
   <div class="ck-container">
     <div class="ck-eyebrow">My oaths</div>
-    <h2 class="ck-section-title">Keeping the cluster busy and the queue moving</h2>
+    <h2 class="ck-section-title">Hardware that heals itself, releases you can trust</h2>
     <p class="ck-section-lead">
-      At Ingenuity Studios I've run the compute platform that every production depends on. The
-      problems are the ones ML platforms face: queueing, placement, failure recovery, reproducible
-      environments, and keeping expensive GPUs busy.
+      At Ingenuity Studios I've run the compute platform every production depends on: a physical
+      fleet that has to stay configured, connected and on the right versions, and releases that
+      can't break it. The same problems show up anywhere expensive hardware has to stay busy and
+      healthy, from render farms to AI accelerators.
     </p>
     <div class="ck-grid-3">
       <div class="ck-card">
-        <div class="ck-card-icon"><i class="fas fa-dharmachakra"></i></div>
-        <h3>Kubernetes &amp; Orchestration</h3>
-        <p>Certified Kubernetes Administrator (CKA). I run my own k3d cluster with Argo Workflows
-          for DAG-orchestrated pipelines, and I think about workloads the way a scheduler does:
-          resources, dependencies, retries.</p>
+        <div class="ck-card-icon"><i class="fas fa-heartbeat"></i></div>
+        <h3>Self-Healing Fleets</h3>
+        <p>Failure triage, auto-retry and self-healing tools that cut workers needing manual fixes
+          by 40%. A pull-model update daemon on every node that eliminated machines running the
+          wrong tool versions. Detect, repair, and escalate only what needs hands.</p>
       </div>
       <div class="ck-card">
-        <div class="ck-card-icon"><i class="fas fa-server"></i></div>
-        <h3>Distributed Compute &amp; Scheduling</h3>
-        <p>Owned scheduling for a heterogeneous fleet of 500+ GPU/CPU nodes: capacity planning,
-          scheduler tuning, resource-aware placement, and failure triage with auto-retry that
-          raised utilization and cut downtime.</p>
+        <div class="ck-card-icon"><i class="fas fa-code-branch"></i></div>
+        <h3>Release Gates &amp; CI/CD</h3>
+        <p>I own the studio's GitLab CI/CD: test and lint gates, versioned package releases,
+          deploys, and fast rollback of bad releases. Deployments tracked in Sentry so silent
+          failures get fixed before anyone files a ticket.</p>
       </div>
       <div class="ck-card">
-        <div class="ck-card-icon"><i class="fas fa-microchip"></i></div>
-        <h3>ML Infrastructure</h3>
-        <p>Experiment tracking and a model registry with MLflow, S3-compatible artifact storage on
-          MinIO, and self-hosted GPU inference for local LLMs on constrained VRAM.</p>
+        <div class="ck-card-icon"><i class="fas fa-seedling"></i></div>
+        <h3>Built From Zero</h3>
+        <p>I created the Render Wrangler role and its runbook, then hired, trained and led the
+          operations team around it. I architected Rez as the studio's package manager and moved
+          every department onto it while productions kept running.</p>
       </div>
     </div>
   </div>
@@ -76,20 +81,20 @@ share-description: "Infrastructure engineer and Certified Kubernetes Administrat
         <h3 class="ck-timeline-role">Pipeline Technical Director</h3>
         <div class="ck-timeline-meta">Ingenuity Studios · Apr 2026 to present</div>
         <p>Architected Rez as the studio's package manager, decoupling pipeline modules so each can
-          be versioned, tested, and deployed independently, and led the studio-wide migration with
-          zero production downtime. Moved code distribution from pushed git checkouts to a
-          pull-based updater service, secured tokens with Vault, and gated production behind
-          GitLab CI checks.</p>
+          be versioned, tested, and deployed independently, and led the studio-wide migration while
+          productions kept running. Own the studio's GitLab CI/CD (tests, Ruff and mypy gates,
+          package publishing, deploys), triage releases and roll back bad ones, and pull secrets
+          from Vault through its Python API.</p>
       </div>
       <div class="ck-timeline-item">
         <h3 class="ck-timeline-role">Technical Lead, Render Operations</h3>
         <div class="ck-timeline-meta">Ingenuity Studios · Sep 2022 to Apr 2026</div>
         <p>Owned a distributed compute platform scheduling thousands of concurrent jobs across a
           heterogeneous fleet of 500+ GPU/CPU nodes, including capacity planning and scheduler
-          tuning. Built failure triage, auto-retry, and resource-aware scheduling; built ieFarm, a
-          service layer over the Deadline API that made job submission reproducible and versioned.
-          Hired and led a five-person operations team and ran on-call and incident response for
-          the farm.</p>
+          tuning. Built failure triage, auto-retry and self-healing tools that cut workers needing
+          manual fixes by 40%, and a pull-model update daemon that eliminated nodes on the wrong
+          tool versions. Built ieFarm, a Python service layer over the Deadline API. Hired, trained
+          and led the operations team, and was on call for the farm.</p>
       </div>
       <div class="ck-timeline-item">
         <h3 class="ck-timeline-role">Technical Artist, Render Farm</h3>
@@ -235,14 +240,6 @@ share-description: "Infrastructure engineer and Certified Kubernetes Administrat
         </div>
         <p>Five years of production services, automation, and scheduler integrations, held to
           Ruff, mypy, and CI.</p>
-      </div>
-      <div class="ck-langcard">
-        <div class="ck-langcard-head">
-          <span class="ck-lang ck-lang-go">Go</span>
-          <span class="ck-level ck-level-learning">Actively learning</span>
-        </div>
-        <p>The language of the Kubernetes ecosystem, and the one I'm building fluency in now for
-          controllers and infrastructure tooling.</p>
       </div>
     </div>
 
