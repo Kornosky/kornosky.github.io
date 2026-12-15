@@ -536,6 +536,7 @@ a.ck-project:hover .ck-arrow {
 .ck-lang-cpp    { --ck-lang-col: #ec4899; }
 .ck-lang-game   { --ck-lang-col: #c2a468; }
 .ck-lang-go     { --ck-lang-col: #00add8; }
+.ck-lang-shell  { --ck-lang-col: #4eaa25; }
 .ck-lang-k8s    { --ck-lang-col: #326ce5; }
 .ck-lang-gpu    { --ck-lang-col: #76b900; }
 .ck-lang-sched  { --ck-lang-col: #c2a468; }
@@ -606,7 +607,7 @@ a.ck-project:hover .ck-arrow {
 /* Language proficiency cards */
 .ck-langs {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.4rem;
   margin: 2rem 0 2.4rem;
 }
