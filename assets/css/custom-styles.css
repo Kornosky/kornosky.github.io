@@ -750,28 +750,8 @@ a.ck-project:hover .ck-arrow {
   .ck-section-title { font-size: 1.6rem; }
 }
 
-/* Credly cert badges in the hero */
-.ck-certs { display: flex; align-items: center; gap: 1rem; margin-top: 1.6rem; flex-wrap: wrap; }
-.ck-certs img { width: 88px; height: auto; display: block; transition: transform .15s ease; }
-.ck-certs a:hover img { transform: translateY(-3px) scale(1.04); }
-.ck-certs-label { font-size: .8rem; opacity: .7; letter-spacing: .04em; }
-
-/* About Me is a separate page: outlined pill so it stands out from the in-page anchors */
-.navbar-custom .navbar-nav .nav-link.ck-nav-page {
-  color: #ffffff;
-  border: 1px solid var(--ck-accent-bright);
-  border-radius: 999px;
-  padding: 0.3rem 0.95rem;
-  margin: 0.2rem 0.4rem;
-  background: rgba(255, 255, 255, 0.04);
-  transition: background .15s ease, box-shadow .15s ease;
-}
-.navbar-custom .navbar-nav .nav-link.ck-nav-page:hover,
-.navbar-custom .navbar-nav .nav-link.ck-nav-page:focus {
-  background: var(--ck-accent);
-  box-shadow: 0 0 12px var(--ck-accent-glow);
-}
-.ck-nav-page-arrow { font-size: 0.75em; margin-left: 0.25rem; }
-@media (max-width: 767px) {
-  .navbar-custom .navbar-nav .nav-link.ck-nav-page { display: inline-block; margin: 0.4rem 1rem; }
-}
+/* Credly cert badges, inline after the hero buttons */
+.ck-certs { display: inline-flex; align-items: center; gap: 0.6rem; vertical-align: middle; margin-left: 0.4rem; }
+.ck-certs img { width: 56px; height: auto; display: block; transition: transform .15s ease; }
+.ck-certs a:hover img { transform: translateY(-3px) scale(1.06); }
+.ck-hero .ck-hero-actions { align-items: center; }
