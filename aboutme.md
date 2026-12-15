@@ -59,11 +59,10 @@ every day, and the certs are how I make sure I can still verify everything it ha
 - **Ansible** and **Terraform** courses, KodeKloud
 - **B.S. Visualization, Minor in Computer Science**, Texas A&M University
 
-<div class="ck-credly" style="display:flex;flex-wrap:wrap;gap:1rem;margin:1.2rem 0;">
-  <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="6da4a4b9-f1e5-4e12-aa20-d447db6763cb" data-share-badge-host="https://www.credly.com"></div>
-  <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="14456321-a5b5-4882-80ba-f0ab2410f305" data-share-badge-host="https://www.credly.com"></div>
+<div class="ck-credly" style="display:flex;flex-wrap:wrap;gap:1.5rem;margin:1.2rem 0;align-items:center;">
+  <a href="https://www.credly.com/badges/6da4a4b9-f1e5-4e12-aa20-d447db6763cb/public_url" target="_blank" rel="noopener" title="Verify on Credly"><img src="/assets/img/badge-terraform-associate.png" alt="HashiCorp Certified: Terraform Associate badge" width="140" height="140" style="width:140px;height:auto;"></a>
+  <a href="https://www.credly.com/badges/14456321-a5b5-4882-80ba-f0ab2410f305/public_url" target="_blank" rel="noopener" title="Verify on Credly"><img src="/assets/img/badge-cka.png" alt="Certified Kubernetes Administrator (CKA) badge" width="140" height="140" style="width:140px;height:auto;"></a>
 </div>
-<script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
 
 ### Games
 
