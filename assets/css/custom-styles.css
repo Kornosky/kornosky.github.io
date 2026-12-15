@@ -749,3 +749,9 @@ a.ck-project:hover .ck-arrow {
   .ck-grid-3, .ck-grid-2, .ck-langs { grid-template-columns: 1fr; }
   .ck-section-title { font-size: 1.6rem; }
 }
+
+/* Credly cert badges in the hero */
+.ck-certs { display: flex; align-items: center; gap: 1rem; margin-top: 1.6rem; flex-wrap: wrap; }
+.ck-certs img { width: 88px; height: auto; display: block; transition: transform .15s ease; }
+.ck-certs a:hover img { transform: translateY(-3px) scale(1.04); }
+.ck-certs-label { font-size: .8rem; opacity: .7; letter-spacing: .04em; }
