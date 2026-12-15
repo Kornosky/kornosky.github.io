@@ -26,7 +26,7 @@
           </li>
         {% else %}
           <li class="nav-item">
-            <a class="nav-link" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
+            <a class="nav-link{% if link[1] == 'aboutme' %} ck-nav-page{% endif %}" href="{{ link[1] | relative_url }}">{{ link[0] }}{% if link[1] == 'aboutme' %} <i class="fas fa-arrow-right ck-nav-page-arrow" aria-hidden="true"></i>{% endif %}</a>
           </li>
         {%- endif -%}
       {%- endfor -%}
